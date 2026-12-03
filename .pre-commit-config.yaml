@@ -9,25 +9,25 @@ ci:
 
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.3
+    rev: v0.17.6
     hooks:
       - id: ruff-check
         args: [--fix, --show-fixes]
       - id: ruff-format
 
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: v2.30.3
+    rev: v2.31.4
     hooks:
       - id: pyproject-fmt
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.6
+    rev: 0.13.12
     hooks:
       - id: uv-lock
       - id: uv-sync
 
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.39.0
+    rev: 0.40.0
     hooks:
       - id: check-github-workflows
       - id: check-meltano
@@ -37,8 +37,8 @@ repos:
         - pyjson5==2.0.1
 
   - repo: https://github.com/henryiii/flake8-lazy
-    rev: v0.10.1
+    rev: v1.0.0
     hooks:
       - id: flake8-lazy
-        args: ["--apply=set"]
-        files: '^tap_pypistats'
+        args: ["--apply=set", "--prefer-absolute"]
+        files: '^src/tap_pypistats'
