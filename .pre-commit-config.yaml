@@ -41,4 +41,4 @@ repos:
     hooks:
       - id: flake8-lazy
         args: ["--apply=set", "--prefer-absolute"]
-        files: '^src/tap_pypistats'
+        files: '^src/'
