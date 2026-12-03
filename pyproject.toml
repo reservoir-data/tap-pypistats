@@ -109,7 +109,7 @@ filterwarnings = [
 minversion = "9"
 
 [tool.tox]
-requires = [ "tox>=4.55", "tox-uv>=1.35" ]
+requires = [ "tox~=4.55", "tox-uv~=1.35" ]
 env_list = [
   { prefix = "3.", start = 13 },
 ]
@@ -117,8 +117,8 @@ env_list = [
 runner = "uv-venv-runner"
 description = "run unit tests on Python {py_dot_ver}"
 deps = [
-  "pytest>=9",
-  "pytest-httpserver>=1.1",
+  "pytest~=9.2",
+  "pytest-httpserver~=1.2",
 ]
 pass_env = [ "TAP_PYPISTATS_*" ]
 commands = [ [ "pytest", { replace = "posargs", default = [ "tests" ], extend = true } ] ]
