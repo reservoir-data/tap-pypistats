@@ -102,6 +102,12 @@ per-file-ignores."tests/*" = [
 keep_full_version = true
 table_format = "long"
 
+[tool.mypy]
+warn_unreachable = true
+enable_error_code = [ "ignore-without-code", "redundant-expr", "truthy-bool" ]
+strict = true
+warn_unused_configs = true
+
 [tool.pytest]
 filterwarnings = [
   "error",
