@@ -1,6 +1,7 @@
 version = 1
 revision = 5
 requires-python = ">=3.13"
+requires-preview-features = ["lock-without-metadata"]
 
 [options]
 prerelease-mode = "allow"
