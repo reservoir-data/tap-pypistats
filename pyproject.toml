@@ -112,7 +112,21 @@ minversion = "9"
 requires = [ "tox~=4.55", "tox-uv~=1.35" ]
 env_list = [
   { prefix = "3.", start = 13 },
+  "dependencies",
+  "typing",
 ]
+[tool.tox.env.dependencies]
+description = "check for unused, missing and transitive dependencies"
+deps = [ "deptry>=0.25" ]
+commands = [ [ "deptry", "src" ] ]
+[tool.tox.env.typing]
+description = "type checks"
+deps = [
+  "mypy>=2.1",
+  "pytest~=9.2",
+  "pytest-httpserver~=1.2",
+]
+commands = [ [ "mypy", "src", "tests" ] ]
 [tool.tox.env_run_base]
 runner = "uv-venv-runner"
 description = "run unit tests on Python {py_dot_ver}"
