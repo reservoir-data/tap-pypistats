@@ -1,7 +1,7 @@
 [build-system]
 build-backend = "hatchling.build"
 requires = [
-  "hatch-pinned-extra==0.4.1",
+  "hatch-pinned-extra==0.5.1",
   "hatch-vcs",
   "hatchling",
 ]
